@@ -1,0 +1,1070 @@
+{
+  "session_id": "370433a7-3503-4a56-bf6b-68ee363889b0",
+  "student": {
+    "profile_id": "21b32990-7397-4fb6-8878-7e90dbeedbd5",
+    "name": "Dheeraj",
+    "student_code": "3524102",
+    "group": "B.Tech CSE"
+  },
+  "started_at": "2026-05-27T12:20:52",
+  "ended_at": "2026-05-27T12:21:03",
+  "duration_seconds": 11,
+  "summary": {
+    "sample_count": 11,
+    "average_attention": 93.5,
+    "average_distraction": 18.3,
+    "average_eye_movement": 16.3,
+    "peak_fatigue": 1.7,
+    "peak_distraction": 25.2,
+    "peak_eye_movement": 38.1,
+    "total_blinks": 0,
+    "focused_seconds": 4,
+    "distracted_seconds": 5,
+    "monitoring_seconds": 2,
+    "high_distraction_events": 1,
+    "distraction_events": 1
+  },
+  "metric_history": {
+    "face_detected": [
+      {
+        "elapsed_seconds": 0,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": true
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": true
+      }
+    ],
+    "eye_openness": [
+      {
+        "elapsed_seconds": 0,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 100.0
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 100.0
+      }
+    ],
+    "blink_count": [
+      {
+        "elapsed_seconds": 0,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 0
+      }
+    ],
+    "blink_rate": [
+      {
+        "elapsed_seconds": 0,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 0
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 0
+      }
+    ],
+    "gaze_balance": [
+      {
+        "elapsed_seconds": 0,
+        "value": -0.02
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": -0.04
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": -0.04
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": -0.04
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": -0.04
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 0.0
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 0.0
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": -0.04
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": -0.03
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": -0.03
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": -0.05
+      }
+    ],
+    "eye_movement": [
+      {
+        "elapsed_seconds": 0,
+        "value": 24.0
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 13.4
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 20.2
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 11.3
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 13.2
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 16.6
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 38.1
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 12.5
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 12.0
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 11.1
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 6.6
+      }
+    ],
+    "head_turn": [
+      {
+        "elapsed_seconds": 0,
+        "value": -0.51
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": -0.47
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": -0.45
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": -0.46
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": -0.45
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": -0.4
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": -0.09
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": -0.17
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": -0.17
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": -0.19
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": -0.17
+      }
+    ],
+    "head_tilt": [
+      {
+        "elapsed_seconds": 0,
+        "value": 0.18
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 0.17
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 0.19
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 0.18
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 0.21
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 0.23
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 0.22
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 0.27
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 0.27
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 0.28
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 0.28
+      }
+    ],
+    "mouth_openness": [
+      {
+        "elapsed_seconds": 0,
+        "value": 0.5
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 0.2
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 0.2
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 0.4
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 0.2
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 0.1
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 0.5
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 0.6
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 0.5
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 0.5
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 0.4
+      }
+    ],
+    "movement_intensity": [
+      {
+        "elapsed_seconds": 0,
+        "value": 6.0
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 3.1
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 3.7
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 3.4
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 3.6
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 4.4
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 8.3
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 2.9
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 3.4
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 2.5
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 2.7
+      }
+    ],
+    "distraction_score": [
+      {
+        "elapsed_seconds": 0,
+        "value": 25.2
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 23.5
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 24.1
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 21.3
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 22.2
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 21.6
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 21.2
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 11.5
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 10.9
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 10.3
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 9.4
+      }
+    ],
+    "attention_score": [
+      {
+        "elapsed_seconds": 0,
+        "value": 90.0
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 91.4
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 91.3
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 91.6
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 91.7
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 92.4
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 95.3
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 96.0
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 96.1
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 96.0
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 96.3
+      }
+    ],
+    "fatigue_score": [
+      {
+        "elapsed_seconds": 0,
+        "value": 1.2
+      },
+      {
+        "elapsed_seconds": 1,
+        "value": 0.6
+      },
+      {
+        "elapsed_seconds": 2,
+        "value": 0.7
+      },
+      {
+        "elapsed_seconds": 3,
+        "value": 0.7
+      },
+      {
+        "elapsed_seconds": 4,
+        "value": 0.7
+      },
+      {
+        "elapsed_seconds": 5,
+        "value": 0.9
+      },
+      {
+        "elapsed_seconds": 6,
+        "value": 1.7
+      },
+      {
+        "elapsed_seconds": 7,
+        "value": 0.6
+      },
+      {
+        "elapsed_seconds": 9,
+        "value": 0.7
+      },
+      {
+        "elapsed_seconds": 10,
+        "value": 0.5
+      },
+      {
+        "elapsed_seconds": 11,
+        "value": 0.5
+      }
+    ]
+  },
+  "state_history": [
+    {
+      "elapsed_seconds": 0,
+      "session_time": "00:28",
+      "face_status": "Tracking",
+      "focus_state": "Distracted",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Variable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 1,
+      "session_time": "00:29",
+      "face_status": "Tracking",
+      "focus_state": "Distracted",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Variable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 2,
+      "session_time": "00:30",
+      "face_status": "Tracking",
+      "focus_state": "Distracted",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Variable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 3,
+      "session_time": "00:31",
+      "face_status": "Tracking",
+      "focus_state": "Distracted",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Variable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 4,
+      "session_time": "00:32",
+      "face_status": "Tracking",
+      "focus_state": "Distracted",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Variable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 5,
+      "session_time": "00:33",
+      "face_status": "Tracking",
+      "focus_state": "Monitoring",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Variable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 6,
+      "session_time": "00:34",
+      "face_status": "Tracking",
+      "focus_state": "Monitoring",
+      "fatigue_level": "Low",
+      "distraction_risk": "Medium",
+      "attention_stability": "Stable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 7,
+      "session_time": "00:35",
+      "face_status": "Tracking",
+      "focus_state": "Focused",
+      "fatigue_level": "Low",
+      "distraction_risk": "Low",
+      "attention_stability": "Stable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 9,
+      "session_time": "00:36",
+      "face_status": "Tracking",
+      "focus_state": "Focused",
+      "fatigue_level": "Low",
+      "distraction_risk": "Low",
+      "attention_stability": "Stable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 10,
+      "session_time": "00:38",
+      "face_status": "Tracking",
+      "focus_state": "Focused",
+      "fatigue_level": "Low",
+      "distraction_risk": "Low",
+      "attention_stability": "Stable",
+      "activity_state": "Still"
+    },
+    {
+      "elapsed_seconds": 11,
+      "session_time": "00:39",
+      "face_status": "Tracking",
+      "focus_state": "Focused",
+      "fatigue_level": "Low",
+      "distraction_risk": "Low",
+      "attention_stability": "Stable",
+      "activity_state": "Still"
+    }
+  ],
+  "events": [
+    {
+      "timestamp": "00:34",
+      "title": "Distraction risk increasing",
+      "level": "warning"
+    },
+    {
+      "timestamp": "00:34",
+      "title": "Attention stabilized",
+      "level": "good"
+    },
+    {
+      "timestamp": "00:32",
+      "title": "Distraction detected",
+      "level": "alert"
+    },
+    {
+      "timestamp": "00:31",
+      "title": "Focus monitoring",
+      "level": "info"
+    },
+    {
+      "timestamp": "00:26",
+      "title": "High distraction risk",
+      "level": "alert"
+    },
+    {
+      "timestamp": "00:24",
+      "title": "Distraction risk increasing",
+      "level": "warning"
+    }
+  ],
+  "samples": [
+    {
+      "elapsed_seconds": 0,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.02,
+        "eye_movement": 24.0,
+        "head_turn": -0.51,
+        "head_tilt": 0.18,
+        "mouth_openness": 0.5,
+        "movement_intensity": 6.0,
+        "distraction_score": 25.2,
+        "attention_score": 90.0,
+        "fatigue_score": 1.2
+      },
+      "cognitive_state": {
+        "session_time": "00:28",
+        "face_status": "Tracking",
+        "focus_state": "Distracted",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Variable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 1,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.04,
+        "eye_movement": 13.4,
+        "head_turn": -0.47,
+        "head_tilt": 0.17,
+        "mouth_openness": 0.2,
+        "movement_intensity": 3.1,
+        "distraction_score": 23.5,
+        "attention_score": 91.4,
+        "fatigue_score": 0.6
+      },
+      "cognitive_state": {
+        "session_time": "00:29",
+        "face_status": "Tracking",
+        "focus_state": "Distracted",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Variable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 2,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.04,
+        "eye_movement": 20.2,
+        "head_turn": -0.45,
+        "head_tilt": 0.19,
+        "mouth_openness": 0.2,
+        "movement_intensity": 3.7,
+        "distraction_score": 24.1,
+        "attention_score": 91.3,
+        "fatigue_score": 0.7
+      },
+      "cognitive_state": {
+        "session_time": "00:30",
+        "face_status": "Tracking",
+        "focus_state": "Distracted",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Variable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 3,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.04,
+        "eye_movement": 11.3,
+        "head_turn": -0.46,
+        "head_tilt": 0.18,
+        "mouth_openness": 0.4,
+        "movement_intensity": 3.4,
+        "distraction_score": 21.3,
+        "attention_score": 91.6,
+        "fatigue_score": 0.7
+      },
+      "cognitive_state": {
+        "session_time": "00:31",
+        "face_status": "Tracking",
+        "focus_state": "Distracted",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Variable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 4,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.04,
+        "eye_movement": 13.2,
+        "head_turn": -0.45,
+        "head_tilt": 0.21,
+        "mouth_openness": 0.2,
+        "movement_intensity": 3.6,
+        "distraction_score": 22.2,
+        "attention_score": 91.7,
+        "fatigue_score": 0.7
+      },
+      "cognitive_state": {
+        "session_time": "00:32",
+        "face_status": "Tracking",
+        "focus_state": "Distracted",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Variable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 5,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": 0.0,
+        "eye_movement": 16.6,
+        "head_turn": -0.4,
+        "head_tilt": 0.23,
+        "mouth_openness": 0.1,
+        "movement_intensity": 4.4,
+        "distraction_score": 21.6,
+        "attention_score": 92.4,
+        "fatigue_score": 0.9
+      },
+      "cognitive_state": {
+        "session_time": "00:33",
+        "face_status": "Tracking",
+        "focus_state": "Monitoring",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Variable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 6,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": 0.0,
+        "eye_movement": 38.1,
+        "head_turn": -0.09,
+        "head_tilt": 0.22,
+        "mouth_openness": 0.5,
+        "movement_intensity": 8.3,
+        "distraction_score": 21.2,
+        "attention_score": 95.3,
+        "fatigue_score": 1.7
+      },
+      "cognitive_state": {
+        "session_time": "00:34",
+        "face_status": "Tracking",
+        "focus_state": "Monitoring",
+        "fatigue_level": "Low",
+        "distraction_risk": "Medium",
+        "attention_stability": "Stable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 7,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.04,
+        "eye_movement": 12.5,
+        "head_turn": -0.17,
+        "head_tilt": 0.27,
+        "mouth_openness": 0.6,
+        "movement_intensity": 2.9,
+        "distraction_score": 11.5,
+        "attention_score": 96.0,
+        "fatigue_score": 0.6
+      },
+      "cognitive_state": {
+        "session_time": "00:35",
+        "face_status": "Tracking",
+        "focus_state": "Focused",
+        "fatigue_level": "Low",
+        "distraction_risk": "Low",
+        "attention_stability": "Stable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 9,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.03,
+        "eye_movement": 12.0,
+        "head_turn": -0.17,
+        "head_tilt": 0.27,
+        "mouth_openness": 0.5,
+        "movement_intensity": 3.4,
+        "distraction_score": 10.9,
+        "attention_score": 96.1,
+        "fatigue_score": 0.7
+      },
+      "cognitive_state": {
+        "session_time": "00:36",
+        "face_status": "Tracking",
+        "focus_state": "Focused",
+        "fatigue_level": "Low",
+        "distraction_risk": "Low",
+        "attention_stability": "Stable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 10,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.03,
+        "eye_movement": 11.1,
+        "head_turn": -0.19,
+        "head_tilt": 0.28,
+        "mouth_openness": 0.5,
+        "movement_intensity": 2.5,
+        "distraction_score": 10.3,
+        "attention_score": 96.0,
+        "fatigue_score": 0.5
+      },
+      "cognitive_state": {
+        "session_time": "00:38",
+        "face_status": "Tracking",
+        "focus_state": "Focused",
+        "fatigue_level": "Low",
+        "distraction_risk": "Low",
+        "attention_stability": "Stable",
+        "activity_state": "Still"
+      }
+    },
+    {
+      "elapsed_seconds": 11,
+      "metrics": {
+        "face_detected": true,
+        "eye_openness": 100.0,
+        "blink_count": 0,
+        "blink_rate": 0,
+        "gaze_balance": -0.05,
+        "eye_movement": 6.6,
+        "head_turn": -0.17,
+        "head_tilt": 0.28,
+        "mouth_openness": 0.4,
+        "movement_intensity": 2.7,
+        "distraction_score": 9.4,
+        "attention_score": 96.3,
+        "fatigue_score": 0.5
+      },
+      "cognitive_state": {
+        "session_time": "00:39",
+        "face_status": "Tracking",
+        "focus_state": "Focused",
+        "fatigue_level": "Low",
+        "distraction_risk": "Low",
+        "attention_stability": "Stable",
+        "activity_state": "Still"
+      }
+    }
+  ]
+}

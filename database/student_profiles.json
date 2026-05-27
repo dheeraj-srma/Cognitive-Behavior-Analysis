@@ -1,0 +1,17 @@
+{
+  "selected_profile_id": "21b32990-7397-4fb6-8878-7e90dbeedbd5",
+  "profiles": [
+    {
+      "profile_id": "guest",
+      "name": "Guest Student",
+      "student_code": "",
+      "group": ""
+    },
+    {
+      "profile_id": "21b32990-7397-4fb6-8878-7e90dbeedbd5",
+      "name": "Dheeraj",
+      "student_code": "3524102",
+      "group": "B.Tech CSE"
+    }
+  ]
+}
